@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ade82d9d08bff43b60849d7cc6ba69, type: 3}
+  m_Name: Crawler
+  m_EditorClassIdentifier: Assembly-CSharp::EntityData
+  objectName: Crawler
+  objectSprite: {fileID: 866090619854095672, guid: a536a5f584c91cc4aa85add141e0345b, type: 3}
+  objectAnimation: {fileID: 0}
+  objectMaxHP: 20
+  objectAtkPower: 10
+  objectDefend: 0

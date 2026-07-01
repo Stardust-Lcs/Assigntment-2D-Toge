@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: a536a5f584c91cc4aa85add141e0345b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4109935090918888881
+    second: crawler2_0
+  - first:
+      213: 821770762200430098
+    second: crawler2_1
+  - first:
+      213: -2057613542904501049
+    second: crawler2_2
+  - first:
+      213: 646763708674327483
+    second: crawler2_3
+  - first:
+      213: -1549767150446687870
+    second: crawler2_4
+  - first:
+      213: -1039404747337780826
+    second: crawler2_5
+  - first:
+      213: -6990116058183275142
+    second: crawler2_6
+  - first:
+      213: 5267758919402146800
+    second: crawler2_7
+  - first:
+      213: -3954016446955357994
+    second: crawler2_8
+  - first:
+      213: 8388342398759851172
+    second: crawler2_9
+  - first:
+      213: -8550669191171480134
+    second: crawler2_10
+  - first:
+      213: 1298340076409708886
+    second: crawler2_11
+  - first:
+      213: -6657296495297345370
+    second: crawler2_12
+  - first:
+      213: 8044447187164816211
+    second: crawler2_13
+  - first:
+      213: 7590491596959199843
+    second: crawler2_14
+  - first:
+      213: -7286174078856072140
+    second: crawler2_15
+  - first:
+      213: -1132382266367392863
+    second: crawler2_16
+  - first:
+      213: -1933739774463916036
+    second: crawler2_17
+  - first:
+      213: 5195698589725113532
+    second: crawler2_18
+  - first:
+      213: -1851423549274365997
+    second: crawler2_19
+  - first:
+      213: -5222646788957889129
+    second: crawler2_20
+  - first:
+      213: -8230946227997836830
+    second: crawler2_21
+  - first:
+      213: 1777289616851685905
+    second: crawler2_22
+  - first:
+      213: -3864740312983262758
+    second: crawler2_23
+  - first:
+      213: 866090619854095672
+    second: crawler2_24
+  - first:
+      213: -7816541893844658496
+    second: crawler2_25
+  - first:
+      213: -8158922332234060875
+    second: crawler2_26
+  - first:
+      213: -1097378143898950546
+    second: crawler2_27
+  - first:
+      213: 8677985343809961387
+    second: crawler2_28
+  - first:
+      213: 1259648883183942476
+    second: crawler2_29
+  - first:
+      213: 9207322450426621227
+    second: crawler2_30
+  - first:
+      213: -2215745168326767774
+    second: crawler2_31
+  - first:
+      213: 423947190585322349
+    second: crawler2_32
+  - first:
+      213: -6945840512958053801
+    second: crawler2_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crawler2_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 154
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4aedd76fc396f6c0800000000000000
+      internalID: -4109935090918888881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 153
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21632cf7724876b00800000000000000
+      internalID: 821770762200430098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_2
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 155
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cce42a6263e173e0800000000000000
+      internalID: -2057613542904501049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 155
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3c5259a24c9f800800000000000000
+      internalID: 646763708674327483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 149
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2894e09dcfe1e7ae0800000000000000
+      internalID: -1549767150446687870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 154
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1b319a3ea4391f0800000000000000
+      internalID: -1039404747337780826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 107
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d6b35fa7e1efe90800000000000000
+      internalID: -6990116058183275142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_7
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 106
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb4c51d3d6da1940800000000000000
+      internalID: 5267758919402146800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_8
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 105
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d87c23adf28029c0800000000000000
+      internalID: -3954016446955357994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 105
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4dd64e7f0696470800000000000000
+      internalID: 8388342398759851172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_10
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 107
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5e85c8cabe55980800000000000000
+      internalID: -8550669191171480134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_11
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 107
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651ed0cab61a40210800000000000000
+      internalID: 1298340076409708886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a849510c188c93a0800000000000000
+      internalID: -6657296495297345370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_13
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 63
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353695d681e93af60800000000000000
+      internalID: 8044447187164816211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_14
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 67
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362375b24e7d65960800000000000000
+      internalID: 7590491596959199843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_15
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 62
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434ff12774f42ea90800000000000000
+      internalID: -7286174078856072140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_16
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 65
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3483f0458f840f0800000000000000
+      internalID: -1132382266367392863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_17
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 65
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7c807abe9f925e0800000000000000
+      internalID: -1933739774463916036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_18
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 63
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc3090e654da1840800000000000000
+      internalID: 5195698589725113532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_19
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 63
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df55b8571c6e46e0800000000000000
+      internalID: -1851423549274365997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 65
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d94dc8a6e6587b0800000000000000
+      internalID: -5222646788957889129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_21
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 83
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9f8dad30ec5cd80800000000000000
+      internalID: -8230946227997836830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_22
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1125f637d733aa810800000000000000
+      internalID: 1777289616851685905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_23
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 15
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9208f592fad5ac0800000000000000
+      internalID: -3864740312983262758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 15
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83583bb74d8f40c00800000000000000
+      internalID: 866090619854095672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 19
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c61e65bf80168390800000000000000
+      internalID: -7816541893844658496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_26
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 14
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbef2ddd5fa5ce80800000000000000
+      internalID: -8158922332234060875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 17
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6420ac646455c0f0800000000000000
+      internalID: -1097378143898950546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_28
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 17
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badb6d731b56e6870800000000000000
+      internalID: 8677985343809961387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_29
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 15
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b75ef3cfb2b7110800000000000000
+      internalID: 1259648883183942476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_30
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 15
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d68267cfaf6cf70800000000000000
+      internalID: 9207322450426621227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 17
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b481942871041e0800000000000000
+      internalID: -2215745168326767774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_32
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bec5249b922e500800000000000000
+      internalID: 423947190585322349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crawler2_33
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7524e96aada6b9f90800000000000000
+      internalID: -6945840512958053801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crawler2_0: -4109935090918888881
+      crawler2_1: 821770762200430098
+      crawler2_10: -8550669191171480134
+      crawler2_11: 1298340076409708886
+      crawler2_12: -6657296495297345370
+      crawler2_13: 8044447187164816211
+      crawler2_14: 7590491596959199843
+      crawler2_15: -7286174078856072140
+      crawler2_16: -1132382266367392863
+      crawler2_17: -1933739774463916036
+      crawler2_18: 5195698589725113532
+      crawler2_19: -1851423549274365997
+      crawler2_2: -2057613542904501049
+      crawler2_20: -5222646788957889129
+      crawler2_21: -8230946227997836830
+      crawler2_22: 1777289616851685905
+      crawler2_23: -3864740312983262758
+      crawler2_24: 866090619854095672
+      crawler2_25: -7816541893844658496
+      crawler2_26: -8158922332234060875
+      crawler2_27: -1097378143898950546
+      crawler2_28: 8677985343809961387
+      crawler2_29: 1259648883183942476
+      crawler2_3: 646763708674327483
+      crawler2_30: 9207322450426621227
+      crawler2_31: -2215745168326767774
+      crawler2_32: 423947190585322349
+      crawler2_33: -6945840512958053801
+      crawler2_4: -1549767150446687870
+      crawler2_5: -1039404747337780826
+      crawler2_6: -6990116058183275142
+      crawler2_7: 5267758919402146800
+      crawler2_8: -3954016446955357994
+      crawler2_9: 8388342398759851172
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

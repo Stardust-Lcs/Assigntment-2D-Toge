@@ -1,0 +1,18 @@
+/[Ll]ibrary/
+/[ thereTemp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ex]orLogs/
+/[Mm]emoryCaptures/
+/Logs/
+/UserSettings/
+
+# Abaikan file hasil build dan file buatan sistem operasi
+*.suo
+*.user
+*.userosscache
+*.sln
+*.csproj
+*.unityproj
+*.booproj
